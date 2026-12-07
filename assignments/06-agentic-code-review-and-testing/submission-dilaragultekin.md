@@ -13,7 +13,7 @@
 
 ## Part I — Guardrails
 
-- `black --check .`, `ruff check .` (E, W, F, I, **B**) and `pytest`, pinned in `requirements-dev.txt`.
+- `black --check .`, `ruff check .` (E, W, F, I, **B**) and `pytest`. Black and ruff are pinned in `requirements-dev.txt`; pytest comes unpinned from `requirements.txt`.
 - Same three steps in [`.github/workflows/ci.yml`](https://github.com/dilaragultekin/week6-habit-tracker/blob/main/.github/workflows/ci.yml) on every push and PR, and locally with `check.ps1`.
 - `conftest.py` gives every test its own temporary SQLite file.
 - The write-up shows a failing test making `pytest` exit 1, and ruff's `B904` catching a real issue in the agent's first validation commit.
