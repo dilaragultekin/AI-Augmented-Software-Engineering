@@ -9,7 +9,7 @@ Keep the application lightweight and easy to understand. Do not introduce unnece
 ## Repository Structure
 
 - `main.py` — FastAPI application, SQLite operations, and URL shortening logic.
-- `test_main.py` — Existing behavioral tests using FastAPI TestClient.
+- `tests/test_main.py` — Existing behavioral tests using FastAPI TestClient.
 - `docs/TASKS.md` — Available feature requirements.
 - `README.md` — Installation and usage instructions.
 - `requirements.txt` — Python dependencies.
