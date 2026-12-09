@@ -26,4 +26,4 @@ Shown with real calls (missing model, 0.05 s timeout, loop guard, both fail) and
 ## Policy and savings
 Small model for short classification, strong model for generation; each model must pass its route's eval set.
 Easy requests: −92% cost, 3.9× faster. Total vs always-strong: **2.8%** at 50% easy traffic, **10.2%** at 80%, **20.2%** at 90%.
-The strong route's long answers are ~99.8% of the cost, so output length is the next lever.
+The strong route's long answers are ~99.8% of the cost at a 50% easy mix (97.8% at 90% easy, 80.4% at 99% easy), so output length is the next lever.
